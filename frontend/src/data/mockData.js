@@ -9,7 +9,7 @@ export const properties = [
     sqft: 8500,
     type: "Villa",
     status: "For Sale",
-    image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2671&auto=format&fit=crop",
+    image: "https://plus.unsplash.com/premium_photo-1682377521753-58d1fd9fa5ce?q=80&w=870&auto=format&fit=crop",
     featured: true,
     description: "Experience the pinnacle of luxury living in this architectural masterpiece. Featuring panoramic city views, an infinity pool, and state-of-the-art smart home technology."
   },
@@ -23,7 +23,7 @@ export const properties = [
     sqft: 6200,
     type: "House",
     status: "For Sale",
-    image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2670&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1670589953882-b94c9cb380f5?q=80&w=1032&auto=format&fit=crop",
     featured: true,
     description: "Direct ocean access with private dock. This modern estate features floor-to-ceiling glass walls, a rooftop terrace, and designer interiors."
   },
@@ -37,7 +37,7 @@ export const properties = [
     sqft: 4500,
     type: "Penthouse",
     status: "For Sale",
-    image: "https://images.unsplash.com/photo-1567496898669-ee935f5f647a?q=80&w=2671&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1690731987727-ab5daed3620b?q=80&w=868&auto=format&fit=crop",
     featured: true,
     description: "Perched atop the city's most prestigious tower, this penthouse offers 360-degree views of Central Park and the skyline."
   },
@@ -51,7 +51,7 @@ export const properties = [
     sqft: 9000,
     type: "Chalet",
     status: "For Sale",
-    image: "https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=2565&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1733413788848-6f9e0c1c414c?q=80&w=464&auto=format&fit=crop",
     featured: false,
     description: "Ski-in/ski-out access with ultimate privacy. Features a home theater, wine cellar, and heated outdoor terraces."
   },
@@ -65,7 +65,7 @@ export const properties = [
     sqft: 12000,
     type: "Estate",
     status: "For Sale",
-    image: "https://images.unsplash.com/photo-1600596542815-2250657d2fc5?q=80&w=2662&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1706808849802-8f876ade0d1f?q=80&w=1032&auto=format&fit=crop",
     featured: false,
     description: "A 18th-century masterpiece restored to perfection. Surrounded by vineyards and lavender fields."
   },
@@ -82,7 +82,7 @@ export const properties = [
     image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=2670&auto=format&fit=crop",
     featured: false,
     description: "Industrial chic meets modern luxury. Exposed brick, high ceilings, and a chef's kitchen in the heart of the city."
-  }
+  },
 ];
 
 export const agents = [
