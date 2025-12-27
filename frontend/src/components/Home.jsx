@@ -221,7 +221,7 @@ const HomePage = () => {
               <FadeIn delay={100}>
                 <div className="relative">
                   <img 
-                    src="https://images.unsplash.com/photo-1736319666684-a0f1f6b679cc?q=80&w=870&auto=format&fit=crop" 
+                    src="/home-loan.avif" 
                     alt="Interior Design" 
                     className="w-full h-auto shadow-2xl border-[8px] border-white/5"
                   />
@@ -279,7 +279,7 @@ const HomePage = () => {
       {/* 5. CTA BANNER */}
       <Section className="py-24 relative isolate overflow-hidden bg-slate-900">
         <img 
-          src="https://images.pexels.com/photos/87223/pexels-photo-87223.jpeg" 
+          src="/home-apartment.jpeg" 
           alt="Background" 
           className="absolute inset-0 -z-10 h-full w-full object-cover opacity-20 mix-blend-overlay"
         />

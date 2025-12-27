@@ -59,7 +59,7 @@ const About = () => {
         {/* Background Image with Parallax-like fix */}
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2666&auto=format&fit=crop')" }}
+          style={{ backgroundImage: "url('/about-hero.avif')" }}
         />
         {/* Premium Overlay Gradient */}
         <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/60 to-transparent" />
@@ -217,22 +217,22 @@ const About = () => {
               {
                 name: "Eleanor Sterling",
                 role: "Founder & CEO",
-                img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1888&auto=format&fit=crop"
+                img: "/agent-1.avif"
               },
               {
                 name: "Marcus Thorne",
                 role: "Head of Acquisitions",
-                img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1887&auto=format&fit=crop"
+                img: "/agent-2.avif"
               },
               {
                 name: "Sarah Jenkins",
                 role: "Senior Broker",
-                img: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1961&auto=format&fit=crop"
+                img: "/agent-3.avif"
               },
               {
                 name: "David Chen",
                 role: "International Liaison",
-                img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop"
+                img: "/agent&investor.avif"
               }
             ].map((person, idx) => (
               <FadeIn key={idx} delay={idx * 50}>
@@ -277,7 +277,7 @@ const About = () => {
           </div>
           <div className="relative h-[400px] md:h-auto">
              <img 
-               src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop"
+               src="buildings.avif"
                alt="Skyscrapers"
                className="absolute inset-0 w-full h-full object-cover"
              />

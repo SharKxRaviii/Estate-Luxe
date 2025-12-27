@@ -78,7 +78,7 @@ const Contact = () => {
           className="absolute inset-0 bg-cover bg-center opacity-40 mix-blend-overlay"
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop')",
+              "url('/buildings.avif')",
           }}
         ></div>
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
