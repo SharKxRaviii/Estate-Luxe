@@ -1,8 +1,0 @@
-fade in is bit late, fix it - done
-add good looking images - done
-try to replace the internal component with @component/ui/button -> library
-
-
-
----------later----------
-make the header search bar and list propery working

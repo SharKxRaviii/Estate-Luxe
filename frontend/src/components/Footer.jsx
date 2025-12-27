@@ -82,7 +82,7 @@ const Footer = () => {
           <p>&copy; {new Date().getFullYear()} EstateLuxe. All rights reserved.</p>
           <p className="flex items-center gap-1">
             <span className="font-serif text-white">ESTATE</span><span className="text-amber-600">LUXE</span>
-            <span className="ml-1"> | Designed with precision & elegance.</span>
+            <span className="ml-1"> | Developed by Ravi Kumar Sahoo</span>
           </p>
         </div>
       </div>
